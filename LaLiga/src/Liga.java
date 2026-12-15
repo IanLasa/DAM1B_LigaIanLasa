@@ -26,7 +26,7 @@ public class Liga {
     }
 
     public void anyadirEquipo(Equipo equipo){
-        
+
     }
 
 }
